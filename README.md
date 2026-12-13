@@ -1,6 +1,6 @@
 # Promo-Package-Auditor
 
-Verify promo packages before upload — exact file list, size, SHA-256, captions.srt, title, category and video-specs. Drag and drop a folder, run the audit, export a TSV report. Single HTML file, offline, no upload.
+Verify promo packages before upload - exact file list, size, SHA-256, captions.srt, title, category and video-specs. Drag and drop a folder, run the audit, export a TSV report. Single HTML file, offline, no upload.
 
 Or visit the live version: https://tekideki.github.io/Promo-Package-Auditor/
 
